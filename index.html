@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Easy Meli · Precio para publicar en MercadoLibre</title>
+  <meta name="description" content="La calculadora de Easy Meli te dice a qué precio publicar en MercadoLibre Chile sin perder plata: usa la comisión real, el envío por peso y tamaño, el IVA y la reserva de publicidad." />
+  <meta name="theme-color" content="#0038B8" />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Calculadora Easy Meli" />
+  <meta property="og:description" content="Descubre a qué precio publicar en MercadoLibre Chile sin perder plata." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo-easymeli.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Akshar:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Easy Meli, inicio">
+        <img src="assets/logo-easymeli.png" alt="Easy Meli" class="nav__logo" />
+      </a>
+      <nav class="nav__links" aria-label="Secciones">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#calculadora">La calculadora</a>
+        <a href="/etiquetas">Conversor de etiquetas</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a href="#calculadora" class="btn btn--primary btn--sm nav__cta">Usar la calculadora</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__fx" aria-hidden="true">
+        <!-- Fondo animado (celular y fallback). En el computador queda tapado por el video. -->
+        <span class="orb orb--blue"></span>
+        <span class="orb orb--yellow"></span>
+        <span class="orb orb--sky"></span>
+        <!-- Video real: solo en pantallas anchas (computador), donde se ve bien. -->
+        <video class="hero__video" autoplay muted loop playsinline preload="auto">
+          <source src="assets/hero-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy reveal">
+          <span class="tag">Herramienta de la comunidad Easy Meli</span>
+          <h1>Descubre a qué precio publicar en MercadoLibre sin perder plata.</h1>
+          <p class="lede">Pones tu costo, el peso y tu reputación. La calculadora usa los costos reales de MercadoLibre Chile (comisión, envío, IVA) y te devuelve el precio exacto para ganar lo que quieres ganar.</p>
+          <div class="hero__actions">
+            <a href="#calculadora" class="btn btn--primary btn--lg">Calcular mi precio</a>
+            <a href="#como-funciona" class="btn btn--ghost btn--lg">Ver cómo funciona</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>Comisión</strong> real por categoría</li>
+            <li><strong>Envío</strong> por peso, tamaño y reputación</li>
+            <li><strong>IVA</strong> y publicidad ya contemplados</li>
+          </ul>
+        </div>
+
+        <!-- Vista previa real del resultado de la herramienta -->
+        <aside class="hero__preview reveal" aria-hidden="true">
+          <div class="pcard">
+            <div class="pcard__top">
+              <span class="pcard__label">Precio para publicar</span>
+              <span class="pcard__badge">Margen 40%</span>
+            </div>
+            <div class="pcard__price">$29.641</div>
+            <div class="pcard__rows">
+              <div><span>Costo del producto</span><b>$10.000</b></div>
+              <div><span>Envío (2,17 kg)</span><b>$3.950</b></div>
+              <div><span>Comisión MercadoLibre</span><b>$4.742</b></div>
+              <div><span>Publicidad (3%)</span><b>$889</b></div>
+              <div class="pcard__net"><span>Te queda limpio</span><b>$8.033</b></div>
+            </div>
+          </div>
+          <div class="pcard__float pcard__float--y">peso volumétrico</div>
+          <div class="pcard__float pcard__float--b">sin perder plata</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== FRANJA: QUÉ CONTEMPLA ===================== -->
+    <section class="strip">
+      <div class="wrap strip__grid">
+        <div class="strip__item reveal">
+          <span class="strip__num">01</span>
+          <h3>Comisión real</h3>
+          <p>El porcentaje que MercadoLibre cobra según tu categoría y tipo de publicación, no un número al ojo.</p>
+        </div>
+        <div class="strip__item reveal">
+          <span class="strip__num">02</span>
+          <h3>Envío verdadero</h3>
+          <p>La tabla oficial por peso y tamaño, con el descuento que te corresponde según tu reputación.</p>
+        </div>
+        <div class="strip__item reveal">
+          <span class="strip__num">03</span>
+          <h3>IVA que se cancela</h3>
+          <p>Compras con factura y todo es afecto a IVA, así que la utilidad se calcula sobre el monto real.</p>
+        </div>
+        <div class="strip__item reveal">
+          <span class="strip__num">04</span>
+          <h3>Publicidad y empaque</h3>
+          <p>Reserva un porcentaje para Product Ads y el costo de embalar cada unidad. Nada queda afuera.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CÓMO FUNCIONA (bento) ===================== -->
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2>Por qué esta calculadora no te miente</h2>
+          <p class="section__sub">La mayoría calcula el precio con un “+30% y listo”. El problema aparece cuando MercadoLibre te descuenta comisión, envío e IVA y el margen que creías tener ya no está. Aquí cada costo entra donde tiene que entrar.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento__cell bento__cell--wide bento--blue reveal">
+            <h3>El envío es lo que rompe los cálculos</h3>
+            <p>MercadoLibre no cobra un fijo: cobra según el peso, y si tu producto es voluminoso usa el <b>peso volumétrico</b> (largo por ancho por alto, dividido 4000). Si mide mucho aunque pese poco, pagas por el tamaño. La calculadora lo detecta sola.</p>
+            <div class="bento__demo">
+              <span>51 × 34 × 5 cm</span>
+              <span class="bento__arrow">vuelve</span>
+              <span><b>2,17 kg</b> facturables</span>
+            </div>
+          </article>
+
+          <article class="bento__cell bento--yellow reveal">
+            <h3>Tu reputación cambia el precio</h3>
+            <p>Verde paga la mitad del envío gratis. Amarilla y roja pagan más. Eliges tu color y el número se ajusta.</p>
+          </article>
+
+          <article class="bento__cell reveal">
+            <h3>Dos formas de usarla</h3>
+            <p><b>Inversa:</b> eliges cuánto quieres ganar y te da el precio. <b>Directa:</b> pones un precio y te dice cuánto ganas.</p>
+          </article>
+
+          <article class="bento__cell bento__cell--wide bento--ink reveal">
+            <h3>El margen se mide sobre tu costo total</h3>
+            <p>No sobre la venta. Un 40% de margen significa que por cada $100 que gastas de verdad (producto, envío, comisión, publicidad, empaque), te quedan $40 limpios después del IVA. Ese es el número que te importa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LA CALCULADORA ===================== -->
+    <section class="section section--calc" id="calculadora">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2>La calculadora</h2>
+          <p class="section__sub">Completa los datos de tu producto una sola vez. Cambia entre los dos modos según lo que necesites: te lo recalcula al instante.</p>
+        </div>
+
+        <div class="calc reveal">
+          <!-- Columna de datos -->
+          <div class="calc__inputs">
+            <div class="modeswitch" role="tablist" aria-label="Modo de cálculo">
+              <button class="modeswitch__btn is-active" role="tab" aria-selected="true" data-mode="inversa" id="tab-inversa">
+                <b>Elijo mi margen</b><span>y me da el precio</span>
+              </button>
+              <button class="modeswitch__btn" role="tab" aria-selected="false" data-mode="directa" id="tab-directa">
+                <b>Pongo un precio</b><span>y me dice cuánto gano</span>
+              </button>
+            </div>
+
+            <!-- Campo específico del modo -->
+            <div class="field field--hero" data-only="inversa">
+              <label for="in-margen">Margen que quieres ganar (sobre tu costo total)</label>
+              <div class="slider">
+                <input type="range" id="in-margen-range" min="5" max="120" step="1" value="40" />
+                <div class="slider__val"><input type="number" id="in-margen" min="0" max="500" step="1" value="40" /><span>%</span></div>
+              </div>
+              <p class="hint">40% es un punto sano para reventa. Súbelo si el producto lo aguanta.</p>
+            </div>
+
+            <div class="field field--hero" data-only="directa" hidden>
+              <label for="in-precio">Precio al que quieres vender</label>
+              <div class="ipt ipt--money"><span class="ipt__pre">$</span><input type="number" id="in-precio" min="0" step="100" value="24990" inputmode="numeric" /></div>
+              <p class="hint">El precio que ve el comprador. Si tienes promo, pon el precio ya con descuento.</p>
+            </div>
+
+            <div class="grid2">
+              <div class="field">
+                <label for="in-costo">Costo del producto <span class="q" data-tip="Lo que te cuesta al proveedor, con IVA incluido (compra con factura).">?</span></label>
+                <div class="ipt ipt--money"><span class="ipt__pre">$</span><input type="number" id="in-costo" min="0" step="100" value="10000" inputmode="numeric" /></div>
+              </div>
+              <div class="field">
+                <label for="in-empaque">Empaque por unidad <span class="q" data-tip="Lo que te cuesta embalar una unidad (caja, bolsa, cinta), con IVA.">?</span></label>
+                <div class="ipt ipt--money"><span class="ipt__pre">$</span><input type="number" id="in-empaque" min="0" step="50" value="500" inputmode="numeric" /></div>
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div class="field">
+                <label for="in-comision">Comisión de tu categoría <span class="q" data-tip="El % que ML cobra por vender en tu categoría. Búscalo en el simulador de MercadoLibre. Clásica va de 8% a 17%, Premium de 12% a 21%.">?</span></label>
+                <div class="ipt ipt--pct"><input type="number" id="in-comision" min="0" max="40" step="0.5" value="16" inputmode="decimal" /><span class="ipt__post">%</span></div>
+              </div>
+              <div class="field">
+                <label for="in-publicidad">Reserva para publicidad <span class="q" data-tip="% del precio de venta que apartas para Product Ads. 3% es un buen punto de partida.">?</span></label>
+                <div class="ipt ipt--pct"><input type="number" id="in-publicidad" min="0" max="30" step="0.5" value="3" inputmode="decimal" /><span class="ipt__post">%</span></div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="in-reputacion">Tu reputación en MercadoLibre <span class="q" data-tip="Verde paga menos envío. Roja paga casi el doble. Elige tu color actual.">?</span></label>
+              <div class="segmented" id="in-reputacion" role="radiogroup" aria-label="Reputación">
+                <button type="button" class="seg seg--verde is-active" data-rep="verde" role="radio" aria-checked="true">Verde</button>
+                <button type="button" class="seg seg--amarilla" data-rep="amarilla" role="radio" aria-checked="false">Amarilla</button>
+                <button type="button" class="seg seg--roja" data-rep="roja" role="radio" aria-checked="false">Roja</button>
+              </div>
+            </div>
+
+            <fieldset class="field field--dims">
+              <legend>Tamaño y peso del paquete ya embalado</legend>
+              <div class="grid4">
+                <div class="subfield">
+                  <label for="in-peso">Peso (kg)</label>
+                  <input type="number" id="in-peso" min="0" step="0.1" value="1.49" inputmode="decimal" />
+                </div>
+                <div class="subfield">
+                  <label for="in-largo">Largo (cm)</label>
+                  <input type="number" id="in-largo" min="0" step="1" value="51" inputmode="numeric" />
+                </div>
+                <div class="subfield">
+                  <label for="in-ancho">Ancho (cm)</label>
+                  <input type="number" id="in-ancho" min="0" step="1" value="34" inputmode="numeric" />
+                </div>
+                <div class="subfield">
+                  <label for="in-alto">Alto (cm)</label>
+                  <input type="number" id="in-alto" min="0" step="1" value="5" inputmode="numeric" />
+                </div>
+              </div>
+              <p class="hint" id="hint-peso"></p>
+            </fieldset>
+          </div>
+
+          <!-- Columna de resultado -->
+          <div class="calc__result">
+            <div class="result" id="result">
+              <div class="result__label" id="result-label">Precio para publicar</div>
+              <div class="result__big" id="result-big">$0</div>
+
+              <!-- Descuento de promoción + precio final que se cobra -->
+              <div class="result__promo">
+                <div class="result__promo-ctrl">
+                  <label for="in-descuento">Descuento de promoción que vas a aplicar</label>
+                  <div class="ipt ipt--pct ipt--tiny"><input type="number" id="in-descuento" min="0" max="90" step="5" value="20" inputmode="numeric" /><span class="ipt__post">%</span></div>
+                </div>
+                <div class="result__final">
+                  <span id="result-final-label">Precio final que cobras tras el descuento</span>
+                  <b id="result-final">$0</b>
+                </div>
+                <p class="result__promo-note" id="result-promo-note"></p>
+              </div>
+
+              <div class="result__meta" id="result-meta"></div>
+
+              <div class="result__break" id="result-break"><!-- filas de desglose por JS --></div>
+
+              <div class="result__alerts" id="result-alerts"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="calc__disclaimer reveal">Los valores de envío salen de la tabla oficial de MercadoLibre Chile validada con cobros reales. MercadoLibre puede ajustar sus tarifas: usa el resultado como tu piso para no vender perdiendo, no como un contrato.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PREGUNTAS ===================== -->
+    <section class="section section--faq" id="preguntas">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="faq reveal">
+          <details class="faq__item">
+            <summary>¿De dónde salen los costos de envío?</summary>
+            <div class="faq__body"><p>De la tabla oficial de MercadoLibre Chile, cruzada con los cobros reales de una cuenta activa. Está separada por peso, por los tres tramos de precio y por los tres colores de reputación (verde, amarilla, roja).</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿Qué es el peso volumétrico y por qué importa?</summary>
+            <div class="faq__body"><p>Es el tamaño convertido a peso: largo por ancho por alto, dividido 4000. MercadoLibre te cobra el envío por el mayor entre el peso real y el volumétrico. Un producto liviano pero grande (una caja plana, por ejemplo) paga como si pesara más. La calculadora usa siempre el que corresponde.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿Qué comisión pongo?</summary>
+            <div class="faq__body"><p>La de tu categoría. En publicación Clásica va de 8% a 17% y en Premium de 12% a 21%. El valor exacto lo ves en el simulador de MercadoLibre al crear o editar la publicación. Pones ese número en el campo de comisión.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿El margen es sobre la venta o sobre el costo?</summary>
+            <div class="faq__body"><p>Sobre tu costo total. Si pusiste 40%, significa que por cada $100 que gastas de verdad (producto, envío, comisión, publicidad y empaque) te quedan $40 limpios ya descontado el IVA. Es el número que de verdad te dice si el negocio conviene.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿Sirve para envío gratis?</summary>
+            <div class="faq__body"><p>Sí. Desde $19.990 el envío gratis es obligatorio y el costo queda a tu cargo con el descuento de tu reputación. La calculadora ya lo mete en el precio. Cuando el resultado cruza ese umbral, te lo avisa.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA CIERRE ===================== -->
+    <section class="close">
+      <div class="wrap close__inner reveal">
+        <h2>Publica con un número que se sostiene.</h2>
+        <p>Guarda esta página. Cada vez que vayas a subir un producto, pasa por aquí antes de poner el precio.</p>
+        <a href="#calculadora" class="btn btn--yellow btn--lg">Ir a la calculadora</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <div class="foot__brand">
+        <span class="foot__word">Easy<span>Meli</span></span>
+        <p>Herramientas para vender mejor en MercadoLibre Chile.</p>
+      </div>
+      <p class="foot__legal">Hecho para la comunidad Easy Meli. Los valores son una referencia basada en las tarifas de MercadoLibre y no reemplazan lo que MercadoLibre te cobre en cada venta.</p>
+    </div>
+  </footer>
+
+  <!-- tooltip flotante -->
+  <div class="tip" id="tip" role="tooltip"></div>
+
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
