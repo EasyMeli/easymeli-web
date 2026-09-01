@@ -1,9 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "cleanUrls": true,
   "functions": {
     "api/convertir.py": {
-      "includeFiles": "core/**",
+      "includeFiles": "api/core/**",
       "maxDuration": 60
     }
   }

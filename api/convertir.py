@@ -11,8 +11,8 @@ import json
 import os
 import sys
 
-# core/ vive en la raiz del proyecto (incluido via vercel.json includeFiles).
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# core/ vive junto a esta funcion (api/core), incluido via vercel.json includeFiles.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core.convertir import (  # noqa: E402
     convertir, LimiteExcedido, SinEtiquetas, MAX_ETIQUETAS_DEFAULT,
 )
