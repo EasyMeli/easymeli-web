@@ -2,6 +2,23 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://easymeli.cl/calculadora/",
+      "permanent": false
+    },
+    {
+      "source": "/index",
+      "destination": "https://easymeli.cl/calculadora/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://easymeli.cl/calculadora/",
+      "permanent": false
+    }
+  ],
   "functions": {
     "api/convertir.py": {
       "includeFiles": "api/core/**",
